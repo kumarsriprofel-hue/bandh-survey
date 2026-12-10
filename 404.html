@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#14532d" />
+    <link rel="icon" href="./favicon.ico" sizes="32x32 48x48" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon-180x180.png" />
+    <title>Bandh Survey</title>
+    <style>#splash{z-index:9999;background:#fff;flex-direction:column;justify-content:center;align-items:center;font-family:Noto Sans Bengali,system-ui,sans-serif;animation:.45s ease-in 2.15s forwards splash-out;display:flex;position:fixed;inset:0}#splash .logo{aspect-ratio:1;width:min(56vw,240px);position:relative}#splash .logo img{width:100%;height:100%;position:absolute;inset:0}#splash .map{opacity:0;animation:.55s ease-out .1s forwards rise}#splash .wave{clip-path:inset(0 100% 0 0);animation:.6s ease-in-out .4s forwards flow}#splash .pin{opacity:0;animation:.6s cubic-bezier(.3,1.5,.6,1) .8s forwards drop}#splash .ping{aspect-ratio:2.4;opacity:0;border:4px solid #22c55e;border-radius:50%;width:34%;animation:.75s ease-out 1.3s forwards ping;position:absolute;top:55%;left:50%;transform:translate(-50%,-50%)scale(.2)}#splash h1{color:#14532d;opacity:0;margin:18px 0 2px;font-size:30px;animation:.5s ease-out 1.35s forwards rise}#splash p{color:#4b5563;opacity:0;margin:0;font-size:15px;animation:.5s ease-out 1.5s forwards rise}@keyframes rise{0%{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}@keyframes flow{to{clip-path:inset(0)}}@keyframes drop{0%{opacity:0;transform:translateY(-70%)}30%{opacity:1}to{opacity:1;transform:none}}@keyframes ping{0%{opacity:.9;transform:translate(-50%,-50%)scale(.2)}to{opacity:0;transform:translate(-50%,-50%)scale(1.6)}}@keyframes splash-out{to{opacity:0;visibility:hidden}}@media (prefers-reduced-motion:reduce){#splash,#splash *{animation-duration:10ms!important;animation-delay:0s!important}#splash{animation-delay:.6s!important}}</style>
+    <script type="module" crossorigin src="./assets/index-ya6KDe8w.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CNiRKxmg.css">
+  <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+  <body>
+    <div id="splash" aria-hidden="true">
+      <div class="logo">
+        <img class="map" src="./logo-map.png" alt="" />
+        <img class="wave" src="./logo-wave.png" alt="" />
+        <span class="ping"></span>
+        <img class="pin" src="./logo-pin.png" alt="" />
+      </div>
+      <h1>বাঁধ জরিপ</h1>
+      <p>Bandh Survey · RUET</p>
+    </div>
+    <div id="root"></div>
+    <script>
+      // Remove the start-up animation when it ends, or at once when tapped.
+      (function () {
+        var s = document.getElementById("splash");
+        var done = function () { if (s && s.parentNode) s.parentNode.removeChild(s); };
+        s.addEventListener("click", done);
+        s.addEventListener("animationend", function (e) { if (e.target === s) done(); });
+        setTimeout(done, 3500);
+      })();
+    </script>
+    <script src="./pk-dev-footer.js" defer></script>
+  </body>
+</html>
