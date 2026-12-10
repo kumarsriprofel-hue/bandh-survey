@@ -1,0 +1,6 @@
+{
+  "appId": "io.github.kumarsriprofelhue.bandhsurvey",
+  "appName": "Bandh Survey",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
